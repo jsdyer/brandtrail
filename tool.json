@@ -1,0 +1,21 @@
+{
+  "id": "brandtrail",
+  "title": "Brand Trail",
+  "description": "Trace internet brands through renames, acquisitions and mergers with links to the original public records.",
+  "category": "business",
+  "tags": [
+    "technology",
+    "acquisitions",
+    "ownership",
+    "brands"
+  ],
+  "icon": "chart",
+  "url": "/brandtrail/",
+  "source": "https://github.com/jsdyer/brandtrail",
+  "hosting": "project",
+  "access": "browser",
+  "data_info": {
+    "mode": "reference",
+    "detail": "Selected historical transactions documented in company statements and public filings. Each event has a date and source."
+  }
+}

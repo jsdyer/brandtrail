@@ -1,0 +1,36 @@
+import {$,el,link,explorer} from './ui.mjs'
+import {when,path} from './model.mjs'
+const data=await fetch('./data/events.json').then(r=>r.json())
+const trails=new Map(data.map(r=>[r.id,path(r,data)]))
+const names=r=>[r.from,...trails.get(r.id).map(x=>x.to)]
+const verbs={Rename:'renamed',Acquisition:'acquired by',Merger:'merged with',Combination:'combined into'}
+const menu=(f,first)=>[['',first],...[...new Set(data.map(f))].sort().map(s=>[s,s])]
+const decade=r=>r.date.slice(0,3)+'0s'
+function render(box,r){
+ const trail=trails.get(r.id)
+ const route=$('route');route.replaceChildren(el('b',r.from))
+ const dest=trail.at(-1).to
+ box.append(el('div',trail.length+' documented step'+(trail.length===1?'':'s')+' / '+r.from,'eyebrow'),el('h2',r.from+' → '+dest))
+ for(const x of trail){
+   const note=(x.id==='offerpal-media'?'filing · ':'')+x.date.slice(0,4)
+   route.append(el('span','↓ '+verbs[x.kind]+' · '+note),el('b',x.to))
+   const node=el('div',null,'event')
+   node.append(el('div',when(x.date)+' · '+(x.id==='offerpal-media'?'Rename evidence':x.kind),'eyebrow'),el('h3',x.from+' → '+x.to),el('p',x.note),
+     link('Read '+(x.url.includes('sec.gov')?'the SEC filing':'the company release'),x.url))
+   box.append(node)
+ }
+ const related=data.filter(a=>a!==r&&(a.date===r.date||names(a).at(-1)===dest))
+ if(related.length){
+  box.append(el('h3','Same date or destination'))
+  for(const a of related){
+   const b=el('button',a.from+' ↗','related')
+   b.onclick=()=>{location.hash='record='+encodeURIComponent(a.id);box.scrollIntoView({block:'start'})}
+   box.append(b)
+  }
+ }
+}
+explorer({data,defaultId:'king',filters:menu(r=>r.kind,'All types'),extra:menu(decade,'Every decade'),
+ match:(r,q,k,t)=>(!k||r.kind===k)&&(!t||decade(r)===t)&&names(r).join(' ').toLowerCase().includes(q),
+ summary:d=>d.length+' starting records',describe:r=>[r.from,r.date.slice(0,4)+' · '+r.kind+' → '+r.to],render,
+ columns:['from','to','event','date','note','source','path'],file:'brand-trail',
+ values:r=>[r.from,r.to,r.kind,r.date,r.note,r.url,names(r).join(' > ')]})

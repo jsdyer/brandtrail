@@ -1,0 +1,218 @@
+[
+  {
+    "id": "activision-blizzard",
+    "from": "Activision Blizzard",
+    "to": "Microsoft",
+    "kind": "Acquisition",
+    "date": "2023-10-13",
+    "note": "Microsoft reported the completion of the Activision Blizzard deal in its 8-K.",
+    "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312523255762/d537928d8k.htm"
+  },
+  {
+    "id": "anchor",
+    "from": "Anchor",
+    "to": "Spotify",
+    "kind": "Acquisition",
+    "date": "2019-02-14",
+    "note": "The podcast creation and distribution platform joined Spotify.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1639920/000163992022000004/ck0001639920-20211231.htm"
+  },
+  {
+    "id": "doubleclick",
+    "from": "DoubleClick",
+    "to": "Google",
+    "kind": "Acquisition",
+    "date": "2008-03-11",
+    "note": "Google reported the close of the advertising company deal.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1288776/000119312508057423/dex991.htm"
+  },
+  {
+    "id": "elance",
+    "from": "Elance",
+    "to": "Elance-oDesk",
+    "kind": "Combination",
+    "date": "2014-03",
+    "note": "Elance and oDesk combined. March is the month the combined company took this name.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1627475/000162747520000006/upwk-20191231.htm"
+  },
+  {
+    "id": "elance-odesk",
+    "from": "Elance-oDesk",
+    "to": "Upwork",
+    "kind": "Rename",
+    "date": "2015-05-05",
+    "note": "The combined freelance marketplace relaunched under the Upwork name.",
+    "url": "https://www.upwork.com/press/releases/elance-odesk-relaunches-as-upwork-debuts-new-freelance-talent-platform"
+  },
+  {
+    "id": "facebook",
+    "from": "Facebook",
+    "to": "Meta Platforms",
+    "kind": "Rename",
+    "date": "2021-10-28",
+    "note": "The corporate parent changed its legal name. The Facebook social network retained its product name.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680121000071/fb-20211028.htm"
+  },
+  {
+    "id": "fitbit",
+    "from": "Fitbit",
+    "to": "Google",
+    "kind": "Acquisition",
+    "date": "2021-01-14",
+    "note": "Google announced that Fitbit had joined its devices business.",
+    "url": "https://blog.google/products-and-platforms/devices/fitbit-acquisition/"
+  },
+  {
+    "id": "freedom-mobile",
+    "from": "Freedom Mobile",
+    "to": "Videotron",
+    "kind": "Acquisition",
+    "date": "2023-04-03",
+    "note": "Quebecor’s Videotron acquired Freedom Mobile from Shaw. This was a separate transaction from the Rogers merger.",
+    "url": "https://www.quebecor.com/en/-/quebecor-closes-acquisition-of-freedom-mobile-934630"
+  },
+  {
+    "id": "gimlet",
+    "from": "Gimlet",
+    "to": "Spotify",
+    "kind": "Acquisition",
+    "date": "2019-02-15",
+    "note": "Spotify bought the podcast production business one day after acquiring Anchor.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1639920/000163992022000004/ck0001639920-20211231.htm"
+  },
+  {
+    "id": "github",
+    "from": "GitHub",
+    "to": "Microsoft",
+    "kind": "Acquisition",
+    "date": "2018-10-26",
+    "note": "Microsoft confirmed that the developer platform had joined the company.",
+    "url": "https://blogs.microsoft.com/blog/2018/10/26/microsoft-completes-github-acquisition/"
+  },
+  {
+    "id": "instagram",
+    "from": "Instagram",
+    "to": "Facebook",
+    "kind": "Acquisition",
+    "date": "2012-09-06",
+    "note": "Facebook welcomed the photo-sharing company after an earlier April agreement.",
+    "url": "https://about.fb.com/news/2012/09/welcoming-instagram-to-facebook/"
+  },
+  {
+    "id": "ironsource",
+    "from": "ironSource",
+    "to": "Unity",
+    "kind": "Merger",
+    "date": "2022-11-07",
+    "note": "Unity announced the completed merger with ironSource.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1810806/000119312522279161/d402948dex991.htm"
+  },
+  {
+    "id": "king",
+    "from": "King",
+    "to": "Activision Blizzard",
+    "kind": "Acquisition",
+    "date": "2016-02-23",
+    "note": "An Activision Blizzard subsidiary acquired the shares of King Digital Entertainment, the mobile games company.",
+    "url": "https://www.sec.gov/Archives/edgar/data/718877/000110465916101119/a16-5034_18k.htm"
+  },
+  {
+    "id": "linkedin",
+    "from": "LinkedIn",
+    "to": "Microsoft",
+    "kind": "Acquisition",
+    "date": "2016-12-08",
+    "note": "Microsoft announced the completion of its LinkedIn purchase.",
+    "url": "https://blogs.microsoft.com/blog/2016/12/08/microsoft-and-linkedin-begin-journey-to-empower-professionals-around-the-world-to-achieve-more/"
+  },
+  {
+    "id": "odesk",
+    "from": "oDesk",
+    "to": "Elance-oDesk",
+    "kind": "Combination",
+    "date": "2014-03",
+    "note": "Elance and oDesk combined. March is the month the combined company took this name.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1627475/000162747520000006/upwk-20191231.htm"
+  },
+  {
+    "id": "offerpal-media",
+    "from": "Offerpal Media",
+    "to": "Tapjoy",
+    "kind": "Rename",
+    "date": "2011-03-11",
+    "note": "Tapjoy listed Offerpal Media as a prior issuer name. This is the filing date. The exact day of the rename is unspecified.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1456760/000145676011000005/xslFormDX01/primary_doc.xml"
+  },
+  {
+    "id": "parcast",
+    "from": "Parcast",
+    "to": "Spotify",
+    "kind": "Acquisition",
+    "date": "2019-04-01",
+    "note": "Spotify bought Cutler Media, known as Parcast.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1639920/000163992022000004/ck0001639920-20211231.htm"
+  },
+  {
+    "id": "shaw",
+    "from": "Shaw",
+    "to": "Rogers",
+    "kind": "Merger",
+    "date": "2023-04-03",
+    "note": "Rogers announced the close of its merger with Shaw. Freedom Mobile followed a separate path.",
+    "url": "https://about.rogers.com/news/rogers-closes-transformative-merger-with-shaw/"
+  },
+  {
+    "id": "skype",
+    "from": "Skype",
+    "to": "Microsoft",
+    "kind": "Acquisition",
+    "date": "2011-10-13",
+    "note": "Microsoft confirmed that its purchase of Skype Global had closed.",
+    "url": "https://news.microsoft.com/source/2011/10/13/microsoft-officially-welcomes-skype/"
+  },
+  {
+    "id": "tapjoy",
+    "from": "Tapjoy",
+    "to": "ironSource",
+    "kind": "Acquisition",
+    "date": "2022-01",
+    "note": "ironSource disclosed the purchase of all outstanding Tapjoy shares in January.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1837430/000110465922039720/is-20211231x20f.htm"
+  },
+  {
+    "id": "the-ringer",
+    "from": "The Ringer",
+    "to": "Spotify",
+    "kind": "Acquisition",
+    "date": "2020-03-06",
+    "note": "Spotify bought Bill Simmons Media Group, known as The Ringer.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1639920/000163992022000004/ck0001639920-20211231.htm"
+  },
+  {
+    "id": "tumblr",
+    "from": "Tumblr",
+    "to": "Yahoo",
+    "kind": "Acquisition",
+    "date": "2013-06-20",
+    "note": "Yahoo announced that it had completed the Tumblr purchase. This historical entry ends at that announcement.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1011006/000119312513265912/d556839dex991.htm"
+  },
+  {
+    "id": "whatsapp",
+    "from": "WhatsApp",
+    "to": "Facebook",
+    "kind": "Acquisition",
+    "date": "2014-10-06",
+    "note": "Facebook reported completion of the WhatsApp transaction in an 8-K.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680114000037/fb_8-kxclosingxofxwhatsapp.htm"
+  },
+  {
+    "id": "youtube",
+    "from": "YouTube",
+    "to": "Google",
+    "kind": "Acquisition",
+    "date": "2006-11-13",
+    "note": "Google announced completion of the YouTube acquisition in a filing exhibit.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1288776/000119312506238320/dex991.htm"
+  }
+]

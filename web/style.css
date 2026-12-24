@@ -74,3 +74,17 @@ em{color:#ad351c}
 button[data-pair]{background:var(--soft);border-color:var(--link)}
 @media(max-width:520px){#compare{padding:8px}.pair{gap:5px}.pair>div{padding:8px}.pair strong{font-size:.92rem}}
 @media(max-width:359px){.pair{grid-template-columns:1fr}}
+
+#buyers{display:grid;grid-template-columns:minmax(0,1fr) minmax(180px,30%);gap:18px;background:#163b34;color:#fff9ee;border-radius:12px;padding:clamp(18px,3vw,38px);margin:32px 0}
+#buyers h2{font-size:clamp(1.65rem,3vw,2.2rem)}
+#buyers .eyebrow,#buyers strong,#buyers label{color:#ffbf85}
+#buyer,.trail-year button{background:#fff9ec;color:#173e36}
+#buyer{width:100%;text-transform:none}
+#buyers :focus-visible{outline:3px solid #ffa95a}
+#years,#buyers .limits{grid-column:1/-1}
+.trail-year{display:flex;align-items:center;flex-wrap:wrap;gap:9px;padding:12px 0;border-block-start:1px solid #597e73}
+.trail-year strong{font:700 1.3rem Georgia,serif;min-width:4em}
+.trail-year button{padding:8px 12px;font-size:.9rem;overflow-wrap:anywhere}
+.trail-year button:hover{background:#ffc190}
+#buyers .limits{font-size:.84rem;color:#cee1db}
+@media(max-width:650px){#buyers{grid-template-columns:minmax(0,1fr)}.trail-year strong{width:100%}}

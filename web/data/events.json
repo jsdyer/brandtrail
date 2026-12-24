@@ -9,6 +9,15 @@
     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312523255762/d537928d8k.htm"
   },
   {
+    "id": "altavista",
+    "from": "AltaVista",
+    "to": "Overture",
+    "kind": "Acquisition",
+    "date": "2003-04-25",
+    "note": "Overture acquired the search business just four days after buying the FAST web search unit.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1060439/000095014803001183/v89918e10vq.htm"
+  },
+  {
     "id": "anchor",
     "from": "Anchor",
     "to": "Spotify",
@@ -16,6 +25,24 @@
     "date": "2019-02-14",
     "note": "The podcast creation and distribution platform joined Spotify.",
     "url": "https://www.sec.gov/Archives/edgar/data/1639920/000163992022000004/ck0001639920-20211231.htm"
+  },
+  {
+    "id": "broadcast-com",
+    "from": "Broadcast.com",
+    "to": "Yahoo",
+    "kind": "Acquisition",
+    "date": "1999-07-20",
+    "note": "The internet broadcaster brought streaming audio and video to Yahoo.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1011006/000091205799010437/0000912057-99-010437-d2.html"
+  },
+  {
+    "id": "compuserve",
+    "from": "CompuServe",
+    "to": "AOL",
+    "kind": "Acquisition",
+    "date": "1998-01-31",
+    "note": "The transaction covered the consumer online service. The network business followed a different path. See the acquisition table on PDF page 32.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1105705/000104746906001488/a2167198zex3.pdf#page=32"
   },
   {
     "id": "doubleclick",
@@ -45,6 +72,15 @@
     "url": "https://www.upwork.com/press/releases/elance-odesk-relaunches-as-upwork-debuts-new-freelance-talent-platform"
   },
   {
+    "id": "encompass",
+    "from": "Encompass",
+    "to": "Yahoo",
+    "kind": "Acquisition",
+    "date": "1999-05-26",
+    "note": "Encompass developed internet access software for consumers.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1011006/000091205799010437/0000912057-99-010437-d2.html"
+  },
+  {
     "id": "facebook",
     "from": "Facebook",
     "to": "Meta Platforms",
@@ -52,6 +88,15 @@
     "date": "2021-10-28",
     "note": "The corporate parent changed its legal name. The Facebook social network retained its product name.",
     "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680121000071/fb-20211028.htm"
+  },
+  {
+    "id": "fast-search",
+    "from": "FAST web search unit",
+    "to": "Overture",
+    "kind": "Acquisition",
+    "date": "2003-04-21",
+    "note": "Only the web search business of Fast Search & Transfer was included in this purchase.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1060439/000095014803001183/v89918e10vq.htm"
   },
   {
     "id": "fitbit",
@@ -63,6 +108,15 @@
     "url": "https://blog.google/products-and-platforms/devices/fitbit-acquisition/"
   },
   {
+    "id": "four11",
+    "from": "Four11",
+    "to": "Yahoo",
+    "kind": "Acquisition",
+    "date": "1997-10-20",
+    "note": "An online directory and communications business.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1011006/000091205799010437/0000912057-99-010437-d2.html"
+  },
+  {
     "id": "freedom-mobile",
     "from": "Freedom Mobile",
     "to": "Videotron",
@@ -70,6 +124,15 @@
     "date": "2023-04-03",
     "note": "Quebecor’s Videotron acquired Freedom Mobile from Shaw. This was a separate transaction from the Rogers merger.",
     "url": "https://www.quebecor.com/en/-/quebecor-closes-acquisition-of-freedom-mobile-934630"
+  },
+  {
+    "id": "geocities",
+    "from": "GeoCities",
+    "to": "Yahoo",
+    "kind": "Acquisition",
+    "date": "1999-05-28",
+    "note": "The personal homepages were organized around themed neighbourhoods. This is the purchase date. See the separate closure history for what happened to those pages.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1011006/000091205799010437/0000912057-99-010437-d2.html"
   },
   {
     "id": "gimlet",
@@ -88,6 +151,33 @@
     "date": "2018-10-26",
     "note": "Microsoft confirmed that the developer platform had joined the company.",
     "url": "https://blogs.microsoft.com/blog/2018/10/26/microsoft-completes-github-acquisition/"
+  },
+  {
+    "id": "hotmail",
+    "from": "Hotmail",
+    "to": "Microsoft",
+    "kind": "Acquisition",
+    "date": "1997-12-31",
+    "note": "Microsoft confirmed the purchase of the free webmail service in this announcement.",
+    "url": "https://news.microsoft.com/source/1997/12/31/microsoft-acquires-hotmail/"
+  },
+  {
+    "id": "hyperparallel",
+    "from": "HyperParallel",
+    "to": "Yahoo",
+    "kind": "Acquisition",
+    "date": "1998-12-17",
+    "note": "Yahoo acquired the outstanding shares of HyperParallel.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1011006/000091205799010437/0000912057-99-010437-d2.html"
+  },
+  {
+    "id": "inktomi",
+    "from": "Inktomi",
+    "to": "Yahoo",
+    "kind": "Acquisition",
+    "date": "2003-03-19",
+    "note": "The search technology and paid inclusion business joined Yahoo.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1011006/000104746904005976/a2129700z10-k.htm"
   },
   {
     "id": "instagram",
@@ -126,6 +216,15 @@
     "url": "https://blogs.microsoft.com/blog/2016/12/08/microsoft-and-linkedin-begin-journey-to-empower-professionals-around-the-world-to-achieve-more/"
   },
   {
+    "id": "log-me-on-com",
+    "from": "Log-Me-On.Com",
+    "to": "Yahoo",
+    "kind": "Acquisition",
+    "date": "1999-01-15",
+    "note": "Yahoo reported buying this company while it was still in development.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1011006/000091205799010437/0000912057-99-010437-d2.html"
+  },
+  {
     "id": "manitoba",
     "from": "Manitoba Telecom Services (MTS)",
     "to": "BCE",
@@ -135,6 +234,24 @@
     "url": "https://www.bce.ca/cs-assets/Z-1.pdf-blt1abb7b591a97bce2#page=1"
   },
   {
+    "id": "mapquest",
+    "from": "MapQuest",
+    "to": "AOL",
+    "kind": "Acquisition",
+    "date": "2000-06-29",
+    "note": "The online mapping and directions provider joined AOL. See the acquisition table on PDF page 32.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1105705/000104746906001488/a2167198zex3.pdf#page=32"
+  },
+  {
+    "id": "icq",
+    "from": "Mirabilis (ICQ)",
+    "to": "AOL",
+    "kind": "Acquisition",
+    "date": "1998-06-08",
+    "note": "The Israeli company behind the ICQ messenger joined AOL. This did not end the ICQ service. See the acquisition table on PDF page 32.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1105705/000104746906001488/a2167198zex3.pdf#page=32"
+  },
+  {
     "id": "mobilicity",
     "from": "Mobilicity",
     "to": "Rogers",
@@ -142,6 +259,33 @@
     "date": "2015-07-02",
     "note": "Rogers confirmed the completed acquisition of Mobilicity. The same release covers separate spectrum purchases.",
     "url": "https://about.rogers.com/news-ideas/rogers-completes-acquisitions-of-mobilicity-and-shaw-aws-spectrum/"
+  },
+  {
+    "id": "moviefone",
+    "from": "Moviefone",
+    "to": "AOL",
+    "kind": "Acquisition",
+    "date": "1999-05-24",
+    "note": "Movie listings and ticket sales became part of AOL. See the acquisition table on PDF page 32.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1105705/000104746906001488/a2167198zex3.pdf#page=32"
+  },
+  {
+    "id": "netscape",
+    "from": "Netscape Communications",
+    "to": "AOL",
+    "kind": "Acquisition",
+    "date": "1999-03-17",
+    "note": "AOL took over the company behind the Netscape browser and web portal. See the acquisition table on PDF page 32.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1105705/000104746906001488/a2167198zex3.pdf#page=32"
+  },
+  {
+    "id": "winamp",
+    "from": "Nullsoft (Winamp)",
+    "to": "AOL",
+    "kind": "Acquisition",
+    "date": "1999-06-01",
+    "note": "Nullsoft made Winamp and SHOUTcast. The filing groups the deal with Spinner.com. See the acquisition table on PDF page 32.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1105705/000104746906001488/a2167198zex3.pdf#page=32"
   },
   {
     "id": "odesk",
@@ -160,6 +304,24 @@
     "date": "2011-03-11",
     "note": "Tapjoy listed Offerpal Media as a prior issuer name. This is the filing date. The exact day of the rename is unspecified.",
     "url": "https://www.sec.gov/Archives/edgar/data/1456760/000145676011000005/xslFormDX01/primary_doc.xml"
+  },
+  {
+    "id": "online-anywhere",
+    "from": "Online Anywhere",
+    "to": "Yahoo",
+    "kind": "Acquisition",
+    "date": "1999-05-28",
+    "note": "Online Anywhere delivered web content to devices other than personal computers.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1011006/000091205799010437/0000912057-99-010437-d2.html"
+  },
+  {
+    "id": "overture",
+    "from": "Overture",
+    "to": "Yahoo",
+    "kind": "Acquisition",
+    "date": "2003-10-07",
+    "note": "Yahoo completed the purchase of Overture, bringing commercial search services into the company.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1011006/000104746904005976/a2129700z10-k.htm"
   },
   {
     "id": "parcast",
@@ -189,6 +351,15 @@
     "url": "https://news.microsoft.com/source/2011/10/13/microsoft-officially-welcomes-skype/"
   },
   {
+    "id": "spinner-com",
+    "from": "Spinner.com",
+    "to": "AOL",
+    "kind": "Acquisition",
+    "date": "1999-06-01",
+    "note": "The same line in the acquisition table names Nullsoft and Spinner.com together. See the acquisition table on PDF page 32.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1105705/000104746906001488/a2167198zex3.pdf#page=32"
+  },
+  {
     "id": "tapjoy",
     "from": "Tapjoy",
     "to": "ironSource",
@@ -216,6 +387,42 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1011006/000119312513265912/d556839dex991.htm"
   },
   {
+    "id": "viaweb",
+    "from": "Viaweb",
+    "to": "Yahoo",
+    "kind": "Acquisition",
+    "date": "1998-06-10",
+    "note": "Viaweb supplied software for hosting online shops.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1011006/000091205799010437/0000912057-99-010437-d2.html"
+  },
+  {
+    "id": "webcal",
+    "from": "WebCal",
+    "to": "Yahoo",
+    "kind": "Acquisition",
+    "date": "1998-07-17",
+    "note": "The publisher of EventCal developed calendars for the web.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1011006/000091205799010437/0000912057-99-010437-d2.html"
+  },
+  {
+    "id": "webcrawler",
+    "from": "WebCrawler",
+    "to": "AOL",
+    "kind": "Acquisition",
+    "date": "1996-06-28",
+    "note": "AOL acquired the search provider. See the acquisition table on PDF page 32.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1105705/000104746906001488/a2167198zex3.pdf#page=32"
+  },
+  {
+    "id": "webtv-networks",
+    "from": "WebTV Networks",
+    "to": "Microsoft",
+    "kind": "Acquisition",
+    "date": "1997-08-01",
+    "note": "Microsoft announced completion of its purchase of the internet television business.",
+    "url": "https://news.microsoft.com/source/1997/08/01/microsoft-completes-acquisition-of-webtv-networks/"
+  },
+  {
     "id": "whatsapp",
     "from": "WhatsApp",
     "to": "Facebook",
@@ -241,5 +448,14 @@
     "date": "2006-11-13",
     "note": "Google announced completion of the YouTube acquisition in a filing exhibit.",
     "url": "https://www.sec.gov/Archives/edgar/data/1288776/000119312506238320/dex991.htm"
+  },
+  {
+    "id": "yoyodyne",
+    "from": "Yoyodyne",
+    "to": "Yahoo",
+    "kind": "Acquisition",
+    "date": "1998-10-20",
+    "note": "An early company in online direct marketing.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1011006/000091205799010437/0000912057-99-010437-d2.html"
   }
 ]

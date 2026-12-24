@@ -8,3 +8,11 @@ test('only chronologically valid paths, including a new successor',()=>{
  assert.equal(m.path(d[0],[...d,{from:'D',to:'B',date:'2024'}]).length,2)
 })
 test('month precision does not invent a day',()=>assert.equal(m.when('2022-01'),'January 2022'))
+
+test('buyer shelf uses direct purchases and the actual years in the data',()=>{
+ const x={from:'A',to:'B',kind:'Acquisition',date:'1997-09'}
+ const y={from:'B',to:'C',kind:'Acquisition',date:'2002-01'}
+ const z={...x,kind:'Rename'}
+ assert.deepEqual([...m.portfolio([x,y,z],'B')],[['1997',[x]]])
+ assert.deepEqual([...m.portfolio([x,y,z],'C')],[['2002',[y]]])
+})

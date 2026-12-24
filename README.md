@@ -8,6 +8,12 @@ Trace internet brands through renames, acquisitions and mergers with links to th
 Compare WIND with Shaw. Follow the name change to Freedom Mobile and see why two different buyers appear on April 3, 2023. Open King for a chain of purchases involving Activision Blizzard and Microsoft. Each path ends at the last recorded event, which may predate a later change in ownership.
 <!-- /coolcode:guide -->
 
+## Explore the early web
+
+[Compare GeoCities and Netscape](https://coolcode.ca/brandtrail/#record=geocities&vs=netscape), then open [AltaVista](https://coolcode.ca/brandtrail/#record=altavista) to see two separate purchases in 2003. The buyer selector groups the first step of each acquisition by year. Later parents are visible in the individual path. One deal can name several businesses, as in the combined Spinner and Nullsoft entry in the [filed acquisition table, PDF page 32](https://www.sec.gov/Archives/edgar/data/1105705/000104746906001488/a2167198zex3.pdf#page=32). The shelf counts neither distinct deals nor all properties presently held by a company.
+
+Search terms also match notes, so SHOUTcast finds Nullsoft. Follow the links for GeoCities, ICQ, Skype and Hotmail to compare the acquisition with a later service change or a mailbox limit.
+
 ## Data and methods
 
 Selected historical transactions documented in company statements and public filings. Each event has a date and source. This is a fixed edition. Source pages can change independently.

@@ -41,7 +41,7 @@ with sync_playwright() as pl:
         page.locator('.related').first.click()
         assert 'Rogers' in page.inner_text('#detail')
         fits()
-        page.locator('[data-pair]').click()
+        page.locator('[data-pair="wind,shaw"]').click()
         assert page.locator('.pair > div').count()==2
         assert 'vs=' in page.url
         fits()
@@ -50,6 +50,16 @@ with sync_playwright() as pl:
         assert page.locator('.pair > div').count()==2
         page.select_option('#compare select','')
         assert 'vs=' not in page.url
+        page.select_option('#buyer','AOL')
+        page.get_by_role('button',name='Nullsoft (Winamp)',exact=True).last.click()
+        assert 'SHOUTcast' in page.inner_text('#detail')
+        page.select_option('#buyer','Yahoo')
+        page.locator('#years button',has_text='GeoCities').click()
+        assert page.locator('#detail a[href*="internetgraveyard"]').count()==1
+        page.fill('#q','AltaVista')
+        assert page.locator('.event').count()==2
+        assert 'Yahoo' in page.inner_text('#route')
+        fits()
         assert not errors,errors
         page.close()
     browser.close()

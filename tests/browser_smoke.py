@@ -41,6 +41,15 @@ with sync_playwright() as pl:
         page.locator('.related').first.click()
         assert 'Rogers' in page.inner_text('#detail')
         fits()
+        page.locator('[data-pair]').click()
+        assert page.locator('.pair > div').count()==2
+        assert 'vs=' in page.url
+        fits()
+        page.reload()
+        page.wait_for_selector('#ready',state='attached')
+        assert page.locator('.pair > div').count()==2
+        page.select_option('#compare select','')
+        assert 'vs=' not in page.url
         assert not errors,errors
         page.close()
     browser.close()

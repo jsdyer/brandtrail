@@ -1,13 +1,17 @@
 {
   "id": "brandtrail",
   "title": "Brand Trail",
-  "description": "Trace internet brands through renames, acquisitions and mergers with links to the original public records.",
+  "description": "Follow an old brand through name changes and sales. Compare two paths, including WIND, Freedom Mobile, Shaw and Rogers.",
   "category": "disclosures",
   "tags": [
     "technology",
     "acquisitions",
     "ownership",
-    "brands"
+    "brands",
+    "WIND Mobile",
+    "Rogers",
+    "MTS",
+    "company history"
   ],
   "icon": "workflow",
   "url": "/brandtrail/",

@@ -126,6 +126,24 @@
     "url": "https://blogs.microsoft.com/blog/2016/12/08/microsoft-and-linkedin-begin-journey-to-empower-professionals-around-the-world-to-achieve-more/"
   },
   {
+    "id": "manitoba",
+    "from": "Manitoba Telecom Services (MTS)",
+    "to": "BCE",
+    "kind": "Acquisition",
+    "date": "2017-03-17",
+    "note": "The first page of the Bell MTS tariff records when BCE completed the acquisition. The operating division was referred to as Bell MTS.",
+    "url": "https://www.bce.ca/cs-assets/Z-1.pdf-blt1abb7b591a97bce2#page=1"
+  },
+  {
+    "id": "mobilicity",
+    "from": "Mobilicity",
+    "to": "Rogers",
+    "kind": "Acquisition",
+    "date": "2015-07-02",
+    "note": "Rogers confirmed the completed acquisition of Mobilicity. The same release covers separate spectrum purchases.",
+    "url": "https://about.rogers.com/news-ideas/rogers-completes-acquisitions-of-mobilicity-and-shaw-aws-spectrum/"
+  },
+  {
     "id": "odesk",
     "from": "oDesk",
     "to": "Elance-oDesk",
@@ -205,6 +223,15 @@
     "date": "2014-10-06",
     "note": "Facebook reported completion of the WhatsApp transaction in an 8-K.",
     "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680114000037/fb_8-kxclosingxofxwhatsapp.htm"
+  },
+  {
+    "id": "wind",
+    "from": "WIND Mobile",
+    "to": "Freedom Mobile",
+    "kind": "Rename",
+    "date": "2016-11-21",
+    "note": "WIND announced the Freedom Mobile name. The new branding and the launch of LTE were separate developments.",
+    "url": "https://www.newswire.ca/news-releases/wind-mobile-becomes-freedom-mobile-and-announces-new-lte-network-602262455.html"
   },
   {
     "id": "youtube",

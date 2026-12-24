@@ -6,6 +6,7 @@ Trace internet brands through renames, acquisitions and mergers with links to th
 
 <!-- coolcode:guide -->
 Open King to see the purchase by an Activision Blizzard subsidiary followed by Microsoft’s acquisition. Compare Shaw with Freedom Mobile for two different purchasers on April 3, 2023. A last recorded event does not establish present ownership.
+Compare WIND and Shaw to trace two different buyers. The first step for WIND was the new Freedom Mobile name. Copy the comparison link to reopen both records.
 <!-- /coolcode:guide -->
 
 ## Data and methods
@@ -13,6 +14,10 @@ Open King to see the purchase by an Activision Blizzard subsidiary followed by M
 Selected historical transactions documented in company statements and public filings. Each event has a date and source. This is a fixed edition. Source pages can change independently.
 
 The hand-reviewed records in [events.json](web/data/events.json) each carry their public source. The two Elance and oDesk rows describe the same combination from different starting points. Do not add rows to estimate deal volume. Renames, purchases, combinations and mergers are separate event types. The date represents the documented event or confirmation. The Offerpal record dates the filing rather than inferring the rename date. Add a unique id, from, to, date, kind, note and HTTPS source. The path builder follows exact names in chronological order and stops at repeated names. Search includes all names in a path. Filters apply to the starting row.
+
+## Using a shared link
+
+Copy link to selection preserves the public record without search text. The standard CoolCode header provides site search, aggregate visit counts by tool ID and the report form. No search text or account information is required. This edition has no scheduled downloads. Updates follow editorial review.
 
 ## Expand or customize
 

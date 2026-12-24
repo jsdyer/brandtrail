@@ -5,8 +5,7 @@
 Trace internet brands through renames, acquisitions and mergers with links to the original public records.
 
 <!-- coolcode:guide -->
-Open King to see the purchase by an Activision Blizzard subsidiary followed by Microsoft’s acquisition. Compare Shaw with Freedom Mobile for two different purchasers on April 3, 2023. A last recorded event does not establish present ownership.
-Compare WIND and Shaw to trace two different buyers. The first step for WIND was the new Freedom Mobile name. Copy the comparison link to reopen both records.
+Compare WIND with Shaw. Follow the name change to Freedom Mobile and see why two different buyers appear on April 3, 2023. Open King for a chain of purchases involving Activision Blizzard and Microsoft. Each path ends at the last recorded event, which may predate a later change in ownership.
 <!-- /coolcode:guide -->
 
 ## Data and methods

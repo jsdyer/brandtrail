@@ -21,6 +21,18 @@ export function explorer({data,filters,extra,defaultId,match,summary,describe,re
  let comparison=starting.get("vs")
  options(f,filters);options(g,extra)
  document.addEventListener('showrecord',e=>reset(e.detail,true))
+ document.addEventListener('openarchive',e=>{
+   comparison=e.detail?.second
+   reset(e.detail?.first||defaultId)
+ })
+ document.addEventListener('restorearchive',()=>{
+   if(!shown)return reset(defaultId)
+   if(!selected)return history.replaceState(null,'',location.pathname)
+   const params=new URLSearchParams({record:selected.id})
+   const other=$('compare').querySelector('select').value
+   if(other)params.set('vs',other)
+   history.replaceState(null,'','#'+params)
+ })
  const hash=()=>new URLSearchParams(location.hash.slice(1)).get('record')
  const show=(row,go=false)=>{
    selected=row
@@ -89,9 +101,10 @@ export function explorer({data,filters,extra,defaultId,match,summary,describe,re
    $('compare').scrollIntoView({block:'center'})
  })
  window.addEventListener('hashchange',()=>{
+   if($('archive').hidden)return
    comparison=new URLSearchParams(location.hash.slice(1)).get('vs')
    reset(hash()||defaultId)
  })
- reset(hash()||defaultId)
+ if(!$('archive').hidden)reset(hash()||defaultId)
  const marker=el('span');marker.id='ready';document.body.append(marker)
 }

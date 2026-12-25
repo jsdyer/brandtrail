@@ -8,17 +8,122 @@
 <title>Trace mergers, company purchases and former names · CoolCode</title>
 <meta name="description" content="{{DESCRIPTION}}">
 <link rel="stylesheet" href="./style.css">
+<link rel="stylesheet" href="./match.css">
 <script type="module" src="./app.mjs"></script>
 {{VISIT_COUNTER}}
 </head>
 <body data-tool-id="{{TOOL_ID}}">
 <header><a href="https://coolcode.ca/">← CoolCode</a><b>{{TITLE}}</b><a href="{{SOURCE_URL}}">Source ↗</a></header>
 <main>
+<div class="mast">
+<div>
+<div class="kicker">Brand Trail · <span id="span">Company archives</span></div>
+<h1>Who bought <em>whom?</em></h1>
+<p class="intro">Match the deals or trace a brand through public records.</p>
+{{COMMITMENTS}}
+</div>
+<div class="modes" aria-label="Choose an activity" role="group">
+<button id="game-mode">Play a round</button>
+<button id="search-mode">Search records</button>
+</div>
+</div>
+<section id="game" aria-label="Match the deals" hidden>
+<div class="machine">
+  <div class="lesson">
+    <div class="switches">
+      <label for="round" id="round-label">Choose a round</label>
+      <select id="round"></select>
+    </div>
+    <div>
+      <span id="period"></span>
+      <h2 id="hook" tabindex="-1"></h2>
+    </div>
+    <p id="hint">Pick a company on the right. You can use it twice.</p>
+  </div>
+  <div class="panel">
+    <div id="prompt" role="status" tabindex="-1"></div>
+    <div class="switchboard">
+      <div id="senders"></div>
+      <svg viewBox="0 0 100 100" preserveAspectRatio="none" id="wires" aria-hidden="true"></svg>
+      <div id="receivers" role="group" aria-labelledby="prompt"></div>
+    </div>
+    <div class="controls">
+      <button id="reveal">Show answers</button>
+      <button id="replay" hidden>Try again</button>
+      <button id="next-trail">Next round →</button>
+    </div>
+  </div>
+</div>
+<div id="trail-result" hidden>
+  <div class="result-actions">
+    <h2>Follow both trails</h2>
+    <button id="compare-trails">Compare full records →</button>
+  </div>
+  <div id="proof"></div>
+</div>
+<div id="share-game"></div>
+<p class="scope">Each line shows one historical deal. Later events can change ownership. Your picks stay in this tab.</p>
+</section>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute">
+<defs>
+  <symbol id="phone" viewBox="0 0 64 64">
+    <g transform="rotate(-12 32 32)">
+    <rect x="17" y="5" width="30" height="54" rx="7" fill="#ffae60"/>
+    <rect x="21" y="13" width="22" height="34" rx="1" fill="#c7eedf"/>
+    <path d="M29 9h6m-5 44h4M26 39v-4m4 4v-9m4 9V25m4 14V20"/>
+    </g><path d="M49 8q7 3 6 10M53 3q8 4 8 13" fill="none"/>
+  </symbol>
+  <symbol id="tower" viewBox="0 0 64 64">
+    <path d="m18 58 14-38 14 38m-21 0 11-22m3 22L28 36M12 58h40M32 25V11" fill="none"/>
+    <circle cx="32" cy="17" r="5" fill="#ff9554"/>
+    <path d="M22 9q-7 8 0 16m20-16q7 8 0 16M16 4q-12 13 0 26M48 4q12 13 0 26" fill="none"/>
+  </symbol>
+  <symbol id="home" viewBox="0 0 64 64">
+    <path d="M12 29v26h40V29L32 12Z" fill="#ffd88e"/>
+    <path d="m4 29 28-23 28 23-5 6-23-19L9 35Z" fill="#f68043"/>
+    <path d="M19 55V37h12v18M38 36h8v8h-8Z" fill="#9ad7c3"/>
+  </symbol>
+  <symbol id="web" viewBox="0 0 64 64">
+    <rect x="5" y="6" width="54" height="43" rx="5" fill="#ffd28e"/>
+    <rect x="10" y="11" width="44" height="31" rx="3" fill="#a1dfd0"/>
+    <path d="M27 49v5l-12 3h34l-12-3v-5M10 18h44"/>
+    <circle cx="28" cy="28" r="7" fill="#fff8ec"/><path d="m33 33 7 6"/>
+  </symbol>
+  <symbol id="camera" viewBox="0 0 64 64">
+    <rect x="6" y="16" width="52" height="37" rx="5" fill="#faab5b"/>
+    <path d="M22 16l4-7h12l4 7m4 7h5" fill="#fff8ec"/>
+    <circle cx="31" cy="34" r="14" fill="#fff8ec"/><circle cx="31" cy="34" r="9" fill="#a1dfd0"/>
+  </symbol>
+  <symbol id="mail" viewBox="0 0 64 64">
+    <rect x="4" y="13" width="56" height="38" rx="3" fill="#ffc877"/>
+    <path d="m5 14 27 22 27-22m0 36L39 31M5 50l20-19" fill="#fff8ec"/>
+  </symbol>
+  <symbol id="music" viewBox="0 0 64 64">
+    <path d="M20 44V14l32-7v32M20 22l32-7V7l-32 7Z" fill="#fff8ec"/>
+    <ellipse cx="13" cy="46" rx="8" ry="6" fill="#ffa85f"/><ellipse cx="45" cy="40" rx="8" ry="6" fill="#ffa85f"/>
+  </symbol>
+  <symbol id="mic" viewBox="0 0 64 64">
+    <rect x="21" y="5" width="22" height="36" rx="11" fill="#ffa85f"/>
+    <path d="M21 17h8m-8 7h8m14-7h-8m8 7h-8M14 29a18 18 0 0 0 36 0M32 47v10M20 58h24" fill="none"/>
+  </symbol>
+  <symbol id="gamepad" viewBox="0 0 64 64">
+    <path d="M4 46Q9 8 20 16H44Q55 8 60 46Q60 60 45 44L40 39H24L19 44Q4 60 4 46Z" fill="#ffbb70"/>
+    <path d="M15 28h12m-6-6v12"/>
+    <circle cx="40" cy="30" r="3" fill="#fff8ec"/><circle cx="48" cy="24" r="3" fill="#9ad7c3"/>
+  </symbol>
+  <symbol id="tv" viewBox="0 0 64 64">
+    <path d="m19 5 13 12L45 5M21 56l-3 4m25-4 3 4"/>
+    <rect x="4" y="17" width="56" height="38" rx="5" fill="#ffb765"/>
+    <rect x="9" y="22" width="36" height="28" rx="7" fill="#b6eadb"/>
+    <circle cx="52" cy="27" r="3" fill="#fff8ec"/><path d="M49 39h6m-6 5h6"/>
+  </symbol>
+</defs>
+</svg>
+<div id="archive" hidden>
 <div class="hero">
-<div><div class="kicker">Company archives · <span id="span">Dated records</span></div>
-<h1>Whatever happened<br>to <em>that brand?</em></h1>
-<p class="intro">Follow a name from one public record to the next. See who bought a company, which names changed and what the original announcements actually said.</p>
-{{COMMITMENTS}}</div>
+<div><div class="kicker">Search &amp; compare</div>
+<h2>Whatever happened to <em>that brand?</em></h2>
+<p>Try a brand, buyer or product. Pick a second record to compare the paths side by side.</p></div>
 <div class="visual"><div id="route" aria-label="Path for the selected brand"></div></div>
 </div>
 <section aria-label="Explorer" id="explore">
@@ -35,7 +140,7 @@
 <article tabindex="-1" id="detail" aria-label="Selected record"></article>
 </div>
 </section>
-<noscript>Enable JavaScript to filter the records or use the source links.</noscript>
+<noscript>Enable JavaScript to play or search. You can also <a href="./data/events.json">read the transaction records and source URLs</a>.</noscript>
 <section id="buyers" aria-labelledby="buyer-heading">
 <div><div class="eyebrow">Follow the money · acquisitions</div>
 <h2 id="buyer-heading">Which names went to the same buyer?</h2>
@@ -44,9 +149,10 @@
 <div id="years" aria-live="polite"></div>
 <p class="limits">Each name is one starting record. A deal can cover several names. Only direct purchases in this collection appear here. Dates can refer to public confirmation.</p>
 </section>
+</div>
 <section class="sources"><h2>Reading the records</h2><p>Each result starts with one dated event. Search looks through every name on that path and each step’s notes. The type and period filters apply to the starting event. Later steps can extend beyond the selected period. A line on the diagram means the next documented change for the named company.</p>
 <p>Dates refer to a close, a public confirmation or a filing, as described at each step. A month indicates that we have used month-level precision. Renames concern a company or issuer and can leave its products unchanged. The last name is the last step in this selection. Later sales, dissolutions and current ownership require separate checks.</p>
-<p>Read the linked SEC filings and company releases for the parties to each transaction. For Canadian regulatory reviews see <a href="https://coolcode.ca/mergerdiary/">Merger Diary</a>.</p><p>Reviewed December 23, 2026. Searches and filters run in your browser. Only the selected record’s public identifier is added to the page link. External links open the named providers.</p></section>
+<p>Read the linked SEC filings and company releases for the parties to each transaction. For Canadian regulatory reviews see <a href="https://coolcode.ca/mergerdiary/">Merger Diary</a>.</p><p>Reviewed December 23, 2026. Searches and filters run in your browser. Links include only the selected public records or the round and whether the answers are visible. External links open the named providers.</p></section>
 <div class="other-tools"><strong>Keep exploring</strong><a href="https://coolcode.ca/internetgraveyard/">Trace retired websites ↗</a><a href="https://coolcode.ca/mergerdiary/">Look up Canadian merger reviews ↗</a></div>
 </main>
 <footer><a href="{{SOURCE_URL}}">Code and data ↗</a> {{ISSUE_LINK}}</footer>

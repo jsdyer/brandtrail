@@ -1,3 +1,4 @@
+import {mountGame} from './game.mjs'
 import {comparison} from './compare.mjs'
 import {$,el,link,explorer,options} from './ui.mjs'
 import {when,path,portfolio} from './model.mjs'
@@ -46,6 +47,7 @@ function render(box,r){
   }
  }
 }
+mountGame(data)
 explorer({data,defaultId:'king',filters:menu(r=>r.kind,'All types'),extra:menu(decade,'Every decade'),
  match:(r,q,k,t)=>(!k||r.kind===k)&&(!t||decade(r)===t)&&[...names(r),...trails.get(r.id).map(t=>t.note)].join(' ').toLowerCase().includes(q),
  summary:d=>d.length+' starting records',describe:r=>[r.from,r.date.slice(0,4)+' · '+r.kind+' → '+r.to],render,

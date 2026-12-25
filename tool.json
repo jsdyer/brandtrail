@@ -1,7 +1,7 @@
 {
   "id": "brandtrail",
   "title": "Brand Trail",
-  "description": "Follow an old brand through name changes and sales. Compare two paths, including WIND, Freedom Mobile, Shaw and Rogers.",
+  "description": "Match brands to buyers, check the original deals and make a challenge with two names. Follow WIND, Freedom Mobile and Shaw.",
   "category": "disclosures",
   "tags": [
     "technology",
@@ -11,7 +11,13 @@
     "WIND Mobile",
     "Rogers",
     "MTS",
-    "company history"
+    "company history",
+    "Freedom Mobile",
+    "Videotron",
+    "Shaw",
+    "mergers",
+    "matching game",
+    "internet history"
   ],
   "icon": "workflow",
   "url": "/brandtrail/",
